@@ -20,6 +20,22 @@
             Product p3 = new();
             //var p4 = new();
             var p5 = new Product();
+
+
+            Product p6 = new Product();
+            p6.Name = "Tablet";
+            p6.Price = 500;
+            p6.Quantity = 5;
+
+
+            Product p7 = new Product()
+            {
+                Name = "Keyboard",
+                Price = 50,
+                Quantity = 5
+            };
+
+            int[] arr = { 2, 43, 5, 65, 4, 3, 3 };
         }
     }
 }

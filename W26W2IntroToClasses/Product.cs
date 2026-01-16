@@ -57,5 +57,21 @@ namespace W26W2IntroToClasses
 
         // auto-implemented property
         public int Quantity { get; set; }
+
+
+        // propfull + tab
+        private double _someVar;
+
+        public double SomeVar
+        {
+            get { return _someVar; }
+            set { _someVar = value; }
+        }
+
+        // prop + tab
+        public int MyProperty { get; set; }
+
+        // propg + tab
+        public int MyProperty1 { get; private set; }
     }
 }
