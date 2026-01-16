@@ -25,5 +25,23 @@ namespace W26W2IntroToClasses
             _name = name;
             _price = price;
         }
+
+        // getter / setter -> id
+        public int GetId()
+        {
+            return id;
+        }
+
+        public void SetId(int id)
+        {
+            this.id = id;
+        }
+
+        // property -> _name
+        public string Name
+        {
+            get { return _name; }
+            set { _name = value; }
+        }
     }
 }
