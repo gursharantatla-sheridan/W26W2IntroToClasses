@@ -41,7 +41,21 @@ namespace W26W2IntroToClasses
         public string Name
         {
             get { return _name; }
-            set { _name = value; }
+            set 
+            {
+                if (!string.IsNullOrEmpty(value))
+                    _name = value; 
+            }
         }
+
+        // expression-bodied property
+        public double Price
+        {
+            get => _price;
+            set => _price = value;
+        }
+
+        // auto-implemented property
+        public int Quantity { get; set; }
     }
 }
