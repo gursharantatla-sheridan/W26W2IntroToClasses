@@ -26,6 +26,9 @@ namespace W26W2IntroToClasses
 
 		public void Withdraw(double amount)
 		{
+			if (amount > Balance)
+				throw new Exception("Insufficient funds. Amount cannot be more than the balance");
+
 			Balance -= amount; 
 		}
 	}

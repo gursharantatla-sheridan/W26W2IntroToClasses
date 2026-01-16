@@ -36,6 +36,26 @@
             };
 
             int[] arr = { 2, 43, 5, 65, 4, 3, 3 };
+
+
+
+            // BankAccount example
+            BankAccount myAcc = new BankAccount(500);
+            Console.WriteLine("\n\nBalance = " + myAcc.Balance.ToString("C"));
+
+            myAcc.Deposit(200);
+            Console.WriteLine("Balance = " + myAcc.Balance.ToString("C"));
+
+            try
+            {
+                myAcc.Withdraw(4000);
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine(ex.Message);
+            }
+
+            Console.WriteLine("Balance = " + myAcc.Balance.ToString("C"));
         }
     }
 }
