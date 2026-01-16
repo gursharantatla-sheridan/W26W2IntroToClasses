@@ -5,6 +5,13 @@
         static void Main(string[] args)
         {
             Product p1 = new Product();
+
+            p1.SetId(102);
+            Console.WriteLine(p1.GetId());
+
+            p1.Name = "Mobile";
+            Console.WriteLine(p1.Name);
+
             Product p2 = new Product(101, "Laptop", 1200);
 
             Product p3 = new();
